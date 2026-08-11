@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="nysonian-logo.png" alt="Nysonian logo" width="120" />
+  <img src="../nysonian-logo.png" alt="Nysonian logo" width="120" />
 </p>
 
 <p align="center"><strong>Nysonian</strong></p>
